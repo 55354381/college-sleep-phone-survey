@@ -1,0 +1,1677 @@
+{
+  "title": "大学生睡前手机使用与睡眠质量调查",
+  "version": "0.1",
+  "language": "zh-CN",
+  "status": "draft",
+  "online_status": "not_created",
+  "estimated_minutes": "8-10",
+  "introduction": "您好！本问卷旨在了解大学生睡前手机使用情况与睡眠质量，仅用于学术研究。问卷匿名回收，不收集姓名、学号、手机号等直接身份信息；答案无对错之分，请根据真实情况填写。完成约需8–10分钟，您可在提交前随时退出；提交即表示您已知情同意参与本研究。本问卷面向年满18周岁的在校大学生；如未满18周岁，请勿填写。",
+  "sections": [
+    {
+      "id": "A",
+      "label": "背景信息",
+      "public_title": "第一部分 背景信息",
+      "public_instruction": "",
+      "purpose": "样本描述与协变量"
+    },
+    {
+      "id": "B",
+      "label": "睡前手机使用",
+      "public_title": "第二部分 睡前手机使用",
+      "public_instruction": "以下问题中的“睡前使用手机”指晚上准备入睡到实际入睡之前使用手机，含躺在床上使用手机。",
+      "purpose": "主要暴露变量：时长与频率"
+    },
+    {
+      "id": "C",
+      "label": "手机依赖（MPAI）",
+      "public_title": "第三部分 手机依赖情况",
+      "public_instruction": "以下题目用于了解您日常的手机使用情况。请根据您的实际情况，判断每种描述出现的频率，并选择最符合的一项。答案无对错之分。",
+      "purpose": "手机依赖倾向：总分与四个维度"
+    },
+    {
+      "id": "D",
+      "label": "睡眠质量（PSQI）",
+      "public_title": "第四部分 睡眠质量情况",
+      "public_instruction": "以下问题关于您最近1个月的睡眠情况。请选择或填写最符合您近1个月实际情况的答案。",
+      "purpose": "睡眠质量：总分与七个成分"
+    },
+    {
+      "id": "E",
+      "label": "专注度检验",
+      "public_title": "第五部分 补充题目",
+      "public_instruction": "",
+      "purpose": "数据质量：注意力检验（正式施测时不标注为“检验”）"
+    }
+  ],
+  "questions": [
+    {
+      "id": "A1",
+      "variable": "grade",
+      "section": "A",
+      "type": "single_choice",
+      "title": "您目前所在年级是？",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "大一",
+          "value": 1
+        },
+        {
+          "label": "大二",
+          "value": 2
+        },
+        {
+          "label": "大三",
+          "value": 3
+        },
+        {
+          "label": "大四",
+          "value": 4
+        },
+        {
+          "label": "大五及以上",
+          "value": 5
+        },
+        {
+          "label": "硕士研究生及以上",
+          "value": 6
+        }
+      ],
+      "scoring": null,
+      "note": "",
+      "platform_order": 1
+    },
+    {
+      "id": "A2",
+      "variable": "gender",
+      "section": "A",
+      "type": "single_choice",
+      "title": "您的性别是？",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "男",
+          "value": 1
+        },
+        {
+          "label": "女",
+          "value": 2
+        },
+        {
+          "label": "其他",
+          "value": 3
+        },
+        {
+          "label": "不愿透露",
+          "value": 4
+        }
+      ],
+      "scoring": null,
+      "note": "",
+      "platform_order": 2
+    },
+    {
+      "id": "A3",
+      "variable": "age",
+      "section": "A",
+      "type": "single_line",
+      "title": "您的年龄是？",
+      "description": "请填写周岁整数，如20。本问卷仅面向年满18周岁的在校大学生。",
+      "required": true,
+      "options": [],
+      "scoring": {
+        "role": "covariate",
+        "min": 18,
+        "max": 60
+      },
+      "note": "",
+      "platform_order": 3
+    },
+    {
+      "id": "A4",
+      "variable": "major",
+      "section": "A",
+      "type": "single_choice",
+      "title": "您所学专业的类别是？",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "人文社科类",
+          "value": 1
+        },
+        {
+          "label": "经管类",
+          "value": 2
+        },
+        {
+          "label": "理工类",
+          "value": 3
+        },
+        {
+          "label": "医药卫生类",
+          "value": 4
+        },
+        {
+          "label": "艺术体育类",
+          "value": 5
+        },
+        {
+          "label": "其他",
+          "value": 6
+        }
+      ],
+      "scoring": null,
+      "note": "",
+      "platform_order": 4
+    },
+    {
+      "id": "A5",
+      "variable": "housing",
+      "section": "A",
+      "type": "single_choice",
+      "title": "您目前的住宿情况是？",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "校内宿舍（与室友同住）",
+          "value": 1
+        },
+        {
+          "label": "校内宿舍（单人住）",
+          "value": 2
+        },
+        {
+          "label": "校外与他人同住（室友或家人）",
+          "value": 3
+        },
+        {
+          "label": "校外独居",
+          "value": 4
+        },
+        {
+          "label": "其他",
+          "value": 5
+        }
+      ],
+      "scoring": null,
+      "note": "",
+      "platform_order": 5
+    },
+    {
+      "id": "B1",
+      "variable": "pre_sleep_phone_duration",
+      "section": "B",
+      "type": "single_choice",
+      "title": "过去一个月，您睡前使用手机的平均时长约为？",
+      "description": "包括刷短视频、使用社交媒体、玩游戏、看剧、阅读等。",
+      "required": true,
+      "options": [
+        {
+          "label": "几乎不使用",
+          "value": 0
+        },
+        {
+          "label": "1–15分钟",
+          "value": 1
+        },
+        {
+          "label": "16–30分钟",
+          "value": 2
+        },
+        {
+          "label": "31–60分钟",
+          "value": 3
+        },
+        {
+          "label": "61–120分钟",
+          "value": 4
+        },
+        {
+          "label": "超过120分钟",
+          "value": 5
+        }
+      ],
+      "scoring": {
+        "role": "exposure",
+        "coding": "ordinal_level",
+        "min": 0,
+        "max": 5
+      },
+      "note": "",
+      "platform_order": 6
+    },
+    {
+      "id": "B2",
+      "variable": "pre_sleep_phone_frequency",
+      "section": "B",
+      "type": "single_choice",
+      "title": "过去一个月，您睡前使用手机的频率是？",
+      "description": "“睡前使用手机”的时间范围同上一题。",
+      "required": true,
+      "options": [
+        {
+          "label": "从不",
+          "value": 0
+        },
+        {
+          "label": "每周少于1次",
+          "value": 1
+        },
+        {
+          "label": "每周1–2次",
+          "value": 2
+        },
+        {
+          "label": "每周3–4次",
+          "value": 3
+        },
+        {
+          "label": "每周5–6次",
+          "value": 4
+        },
+        {
+          "label": "每晚",
+          "value": 5
+        }
+      ],
+      "scoring": {
+        "role": "exposure",
+        "coding": "ordinal_level",
+        "min": 0,
+        "max": 5
+      },
+      "note": "",
+      "platform_order": 7
+    },
+    {
+      "id": "C1",
+      "variable": "mpai_01",
+      "section": "C",
+      "type": "single_choice",
+      "title": "你的朋友和家人曾因为你在用手机而抱怨。",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "几乎没有",
+          "value": 1
+        },
+        {
+          "label": "偶尔",
+          "value": 2
+        },
+        {
+          "label": "有时",
+          "value": 3
+        },
+        {
+          "label": "经常",
+          "value": 4
+        },
+        {
+          "label": "总是",
+          "value": 5
+        }
+      ],
+      "scoring": {
+        "instrument": "MPAI",
+        "item": 1,
+        "dimension": "失控性",
+        "min": 1,
+        "max": 5
+      },
+      "note": "",
+      "platform_order": 8
+    },
+    {
+      "id": "C2",
+      "variable": "mpai_02",
+      "section": "C",
+      "type": "single_choice",
+      "title": "有人说过你花了太多的时间在手机上面。",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "几乎没有",
+          "value": 1
+        },
+        {
+          "label": "偶尔",
+          "value": 2
+        },
+        {
+          "label": "有时",
+          "value": 3
+        },
+        {
+          "label": "经常",
+          "value": 4
+        },
+        {
+          "label": "总是",
+          "value": 5
+        }
+      ],
+      "scoring": {
+        "instrument": "MPAI",
+        "item": 2,
+        "dimension": "失控性",
+        "min": 1,
+        "max": 5
+      },
+      "note": "",
+      "platform_order": 9
+    },
+    {
+      "id": "C3",
+      "variable": "mpai_03",
+      "section": "C",
+      "type": "single_choice",
+      "title": "你曾试图向其他人隐瞒你在手机上花了多长时间。",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "几乎没有",
+          "value": 1
+        },
+        {
+          "label": "偶尔",
+          "value": 2
+        },
+        {
+          "label": "有时",
+          "value": 3
+        },
+        {
+          "label": "经常",
+          "value": 4
+        },
+        {
+          "label": "总是",
+          "value": 5
+        }
+      ],
+      "scoring": {
+        "instrument": "MPAI",
+        "item": 3,
+        "dimension": "失控性",
+        "min": 1,
+        "max": 5
+      },
+      "note": "",
+      "platform_order": 10
+    },
+    {
+      "id": "C4",
+      "variable": "mpai_04",
+      "section": "C",
+      "type": "single_choice",
+      "title": "你的话费超支。",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "几乎没有",
+          "value": 1
+        },
+        {
+          "label": "偶尔",
+          "value": 2
+        },
+        {
+          "label": "有时",
+          "value": 3
+        },
+        {
+          "label": "经常",
+          "value": 4
+        },
+        {
+          "label": "总是",
+          "value": 5
+        }
+      ],
+      "scoring": {
+        "instrument": "MPAI",
+        "item": 4,
+        "dimension": "失控性",
+        "min": 1,
+        "max": 5
+      },
+      "note": "",
+      "platform_order": 11
+    },
+    {
+      "id": "C5",
+      "variable": "mpai_05",
+      "section": "C",
+      "type": "single_choice",
+      "title": "你发现自己使用手机的时间比本来打算的要长。",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "几乎没有",
+          "value": 1
+        },
+        {
+          "label": "偶尔",
+          "value": 2
+        },
+        {
+          "label": "有时",
+          "value": 3
+        },
+        {
+          "label": "经常",
+          "value": 4
+        },
+        {
+          "label": "总是",
+          "value": 5
+        }
+      ],
+      "scoring": {
+        "instrument": "MPAI",
+        "item": 5,
+        "dimension": "失控性",
+        "min": 1,
+        "max": 5
+      },
+      "note": "",
+      "platform_order": 12
+    },
+    {
+      "id": "C6",
+      "variable": "mpai_06",
+      "section": "C",
+      "type": "single_choice",
+      "title": "你尝试在手机上少花些时间但是做不到。",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "几乎没有",
+          "value": 1
+        },
+        {
+          "label": "偶尔",
+          "value": 2
+        },
+        {
+          "label": "有时",
+          "value": 3
+        },
+        {
+          "label": "经常",
+          "value": 4
+        },
+        {
+          "label": "总是",
+          "value": 5
+        }
+      ],
+      "scoring": {
+        "instrument": "MPAI",
+        "item": 6,
+        "dimension": "失控性",
+        "min": 1,
+        "max": 5
+      },
+      "note": "",
+      "platform_order": 13
+    },
+    {
+      "id": "C7",
+      "variable": "mpai_07",
+      "section": "C",
+      "type": "single_choice",
+      "title": "你从未觉得在手机上花够了时间。",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "几乎没有",
+          "value": 1
+        },
+        {
+          "label": "偶尔",
+          "value": 2
+        },
+        {
+          "label": "有时",
+          "value": 3
+        },
+        {
+          "label": "经常",
+          "value": 4
+        },
+        {
+          "label": "总是",
+          "value": 5
+        }
+      ],
+      "scoring": {
+        "instrument": "MPAI",
+        "item": 7,
+        "dimension": "失控性",
+        "min": 1,
+        "max": 5
+      },
+      "note": "",
+      "platform_order": 14
+    },
+    {
+      "id": "C8",
+      "variable": "mpai_08",
+      "section": "C",
+      "type": "single_choice",
+      "title": "当在手机信号区以外呆上一阵时，你总担心会错过电话或信息。",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "几乎没有",
+          "value": 1
+        },
+        {
+          "label": "偶尔",
+          "value": 2
+        },
+        {
+          "label": "有时",
+          "value": 3
+        },
+        {
+          "label": "经常",
+          "value": 4
+        },
+        {
+          "label": "总是",
+          "value": 5
+        }
+      ],
+      "scoring": {
+        "instrument": "MPAI",
+        "item": 8,
+        "dimension": "戒断性",
+        "min": 1,
+        "max": 5
+      },
+      "note": "",
+      "platform_order": 15
+    },
+    {
+      "id": "C9",
+      "variable": "mpai_09",
+      "section": "C",
+      "type": "single_choice",
+      "title": "你很难做到将手机关机。",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "几乎没有",
+          "value": 1
+        },
+        {
+          "label": "偶尔",
+          "value": 2
+        },
+        {
+          "label": "有时",
+          "value": 3
+        },
+        {
+          "label": "经常",
+          "value": 4
+        },
+        {
+          "label": "总是",
+          "value": 5
+        }
+      ],
+      "scoring": {
+        "instrument": "MPAI",
+        "item": 9,
+        "dimension": "戒断性",
+        "min": 1,
+        "max": 5
+      },
+      "note": "",
+      "platform_order": 16
+    },
+    {
+      "id": "C10",
+      "variable": "mpai_10",
+      "section": "C",
+      "type": "single_choice",
+      "title": "如果你有一阵子没有查看信息或手机没有开机，你会变得焦虑。",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "几乎没有",
+          "value": 1
+        },
+        {
+          "label": "偶尔",
+          "value": 2
+        },
+        {
+          "label": "有时",
+          "value": 3
+        },
+        {
+          "label": "经常",
+          "value": 4
+        },
+        {
+          "label": "总是",
+          "value": 5
+        }
+      ],
+      "scoring": {
+        "instrument": "MPAI",
+        "item": 10,
+        "dimension": "戒断性",
+        "min": 1,
+        "max": 5
+      },
+      "note": "",
+      "platform_order": 17
+    },
+    {
+      "id": "C11",
+      "variable": "mpai_11",
+      "section": "C",
+      "type": "single_choice",
+      "title": "没有手机你会心神不定。",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "几乎没有",
+          "value": 1
+        },
+        {
+          "label": "偶尔",
+          "value": 2
+        },
+        {
+          "label": "有时",
+          "value": 3
+        },
+        {
+          "label": "经常",
+          "value": 4
+        },
+        {
+          "label": "总是",
+          "value": 5
+        }
+      ],
+      "scoring": {
+        "instrument": "MPAI",
+        "item": 11,
+        "dimension": "戒断性",
+        "min": 1,
+        "max": 5
+      },
+      "note": "",
+      "platform_order": 18
+    },
+    {
+      "id": "C12",
+      "variable": "mpai_12",
+      "section": "C",
+      "type": "single_choice",
+      "title": "如果你没有手机，你的朋友会很难联系到你。",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "几乎没有",
+          "value": 1
+        },
+        {
+          "label": "偶尔",
+          "value": 2
+        },
+        {
+          "label": "有时",
+          "value": 3
+        },
+        {
+          "label": "经常",
+          "value": 4
+        },
+        {
+          "label": "总是",
+          "value": 5
+        }
+      ],
+      "scoring": {
+        "instrument": "MPAI",
+        "item": 12,
+        "dimension": "逃避性",
+        "min": 1,
+        "max": 5
+      },
+      "note": "",
+      "platform_order": 19
+    },
+    {
+      "id": "C13",
+      "variable": "mpai_13",
+      "section": "C",
+      "type": "single_choice",
+      "title": "当感到被孤立时，你会用手机与别人聊天。",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "几乎没有",
+          "value": 1
+        },
+        {
+          "label": "偶尔",
+          "value": 2
+        },
+        {
+          "label": "有时",
+          "value": 3
+        },
+        {
+          "label": "经常",
+          "value": 4
+        },
+        {
+          "label": "总是",
+          "value": 5
+        }
+      ],
+      "scoring": {
+        "instrument": "MPAI",
+        "item": 13,
+        "dimension": "逃避性",
+        "min": 1,
+        "max": 5
+      },
+      "note": "",
+      "platform_order": 20
+    },
+    {
+      "id": "C14",
+      "variable": "mpai_14",
+      "section": "C",
+      "type": "single_choice",
+      "title": "当感到孤独的时候，你会用手机与别人聊天。",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "几乎没有",
+          "value": 1
+        },
+        {
+          "label": "偶尔",
+          "value": 2
+        },
+        {
+          "label": "有时",
+          "value": 3
+        },
+        {
+          "label": "经常",
+          "value": 4
+        },
+        {
+          "label": "总是",
+          "value": 5
+        }
+      ],
+      "scoring": {
+        "instrument": "MPAI",
+        "item": 14,
+        "dimension": "逃避性",
+        "min": 1,
+        "max": 5
+      },
+      "note": "",
+      "platform_order": 21
+    },
+    {
+      "id": "C15",
+      "variable": "mpai_15",
+      "section": "C",
+      "type": "single_choice",
+      "title": "当心情低落的时候，你会玩手机来改善情绪。",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "几乎没有",
+          "value": 1
+        },
+        {
+          "label": "偶尔",
+          "value": 2
+        },
+        {
+          "label": "有时",
+          "value": 3
+        },
+        {
+          "label": "经常",
+          "value": 4
+        },
+        {
+          "label": "总是",
+          "value": 5
+        }
+      ],
+      "scoring": {
+        "instrument": "MPAI",
+        "item": 15,
+        "dimension": "低效性",
+        "min": 1,
+        "max": 5
+      },
+      "note": "",
+      "platform_order": 22
+    },
+    {
+      "id": "C16",
+      "variable": "mpai_16",
+      "section": "C",
+      "type": "single_choice",
+      "title": "你发现自己在有其他必须要做的事情时却沉迷于手机，为此给你带来些麻烦。",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "几乎没有",
+          "value": 1
+        },
+        {
+          "label": "偶尔",
+          "value": 2
+        },
+        {
+          "label": "有时",
+          "value": 3
+        },
+        {
+          "label": "经常",
+          "value": 4
+        },
+        {
+          "label": "总是",
+          "value": 5
+        }
+      ],
+      "scoring": {
+        "instrument": "MPAI",
+        "item": 16,
+        "dimension": "低效性",
+        "min": 1,
+        "max": 5
+      },
+      "note": "",
+      "platform_order": 23
+    },
+    {
+      "id": "C17",
+      "variable": "mpai_17",
+      "section": "C",
+      "type": "single_choice",
+      "title": "在手机上耗费的时间直接导致你的办事效率降低。",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "几乎没有",
+          "value": 1
+        },
+        {
+          "label": "偶尔",
+          "value": 2
+        },
+        {
+          "label": "有时",
+          "value": 3
+        },
+        {
+          "label": "经常",
+          "value": 4
+        },
+        {
+          "label": "总是",
+          "value": 5
+        }
+      ],
+      "scoring": {
+        "instrument": "MPAI",
+        "item": 17,
+        "dimension": "低效性",
+        "min": 1,
+        "max": 5
+      },
+      "note": "",
+      "platform_order": 24
+    },
+    {
+      "id": "D1",
+      "variable": "psqi_01",
+      "section": "D",
+      "type": "single_line",
+      "title": "近1个月，晚上上床睡觉通常在几点钟？",
+      "description": "请填写24小时制时间，如23:30；若为次日凌晨，请填00:30。",
+      "required": true,
+      "options": [],
+      "scoring": {
+        "instrument": "PSQI",
+        "item": "1",
+        "role": "bedtime",
+        "component": [
+          "D"
+        ]
+      },
+      "note": "",
+      "platform_order": 25
+    },
+    {
+      "id": "D2",
+      "variable": "psqi_02",
+      "section": "D",
+      "type": "single_line",
+      "title": "近1个月，从上床到入睡通常需要多少分钟？",
+      "description": "请填写整数分钟数，如20。",
+      "required": true,
+      "options": [],
+      "scoring": {
+        "instrument": "PSQI",
+        "item": "2",
+        "role": "latency_minutes",
+        "component": [
+          "B"
+        ]
+      },
+      "note": "",
+      "platform_order": 26
+    },
+    {
+      "id": "D3",
+      "variable": "psqi_03",
+      "section": "D",
+      "type": "single_line",
+      "title": "近1个月，通常早上几点起床？",
+      "description": "请填写24小时制时间，如07:00。",
+      "required": true,
+      "options": [],
+      "scoring": {
+        "instrument": "PSQI",
+        "item": "3",
+        "role": "wake_time",
+        "component": [
+          "D"
+        ]
+      },
+      "note": "",
+      "platform_order": 27
+    },
+    {
+      "id": "D4",
+      "variable": "psqi_04",
+      "section": "D",
+      "type": "single_line",
+      "title": "近1个月，每夜通常实际睡眠多少小时？",
+      "description": "请填写小时数，可保留1位小数，如6.5；此处指实际睡着的时间，不等于卧床时间。",
+      "required": true,
+      "options": [],
+      "scoring": {
+        "instrument": "PSQI",
+        "item": "4",
+        "role": "sleep_hours",
+        "component": [
+          "C",
+          "D"
+        ]
+      },
+      "note": "",
+      "platform_order": 28
+    },
+    {
+      "id": "D5",
+      "variable": "psqi_05",
+      "section": "D",
+      "type": "single_choice",
+      "title": "近1个月，您因“入睡困难（30分钟内不能入睡）”影响睡眠而烦恼的频率是？",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "无",
+          "value": 0
+        },
+        {
+          "label": "少于1次/周",
+          "value": 1
+        },
+        {
+          "label": "1–2次/周",
+          "value": 2
+        },
+        {
+          "label": "3次及以上/周",
+          "value": 3
+        }
+      ],
+      "scoring": {
+        "instrument": "PSQI",
+        "item": "5a",
+        "role": "scored",
+        "min": 0,
+        "max": 3,
+        "component": [
+          "E",
+          "B"
+        ]
+      },
+      "note": "",
+      "platform_order": 29
+    },
+    {
+      "id": "D6",
+      "variable": "psqi_06",
+      "section": "D",
+      "type": "single_choice",
+      "title": "近1个月，您因“夜间易醒或早醒”影响睡眠而烦恼的频率是？",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "无",
+          "value": 0
+        },
+        {
+          "label": "少于1次/周",
+          "value": 1
+        },
+        {
+          "label": "1–2次/周",
+          "value": 2
+        },
+        {
+          "label": "3次及以上/周",
+          "value": 3
+        }
+      ],
+      "scoring": {
+        "instrument": "PSQI",
+        "item": "5b",
+        "role": "scored",
+        "min": 0,
+        "max": 3,
+        "component": [
+          "E"
+        ]
+      },
+      "note": "",
+      "platform_order": 30
+    },
+    {
+      "id": "D7",
+      "variable": "psqi_07",
+      "section": "D",
+      "type": "single_choice",
+      "title": "近1个月，您因“夜间去厕所”影响睡眠而烦恼的频率是？",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "无",
+          "value": 0
+        },
+        {
+          "label": "少于1次/周",
+          "value": 1
+        },
+        {
+          "label": "1–2次/周",
+          "value": 2
+        },
+        {
+          "label": "3次及以上/周",
+          "value": 3
+        }
+      ],
+      "scoring": {
+        "instrument": "PSQI",
+        "item": "5c",
+        "role": "scored",
+        "min": 0,
+        "max": 3,
+        "component": [
+          "E"
+        ]
+      },
+      "note": "",
+      "platform_order": 31
+    },
+    {
+      "id": "D8",
+      "variable": "psqi_08",
+      "section": "D",
+      "type": "single_choice",
+      "title": "近1个月，您因“呼吸不畅”影响睡眠而烦恼的频率是？",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "无",
+          "value": 0
+        },
+        {
+          "label": "少于1次/周",
+          "value": 1
+        },
+        {
+          "label": "1–2次/周",
+          "value": 2
+        },
+        {
+          "label": "3次及以上/周",
+          "value": 3
+        }
+      ],
+      "scoring": {
+        "instrument": "PSQI",
+        "item": "5d",
+        "role": "scored",
+        "min": 0,
+        "max": 3,
+        "component": [
+          "E"
+        ]
+      },
+      "note": "",
+      "platform_order": 32
+    },
+    {
+      "id": "D9",
+      "variable": "psqi_09",
+      "section": "D",
+      "type": "single_choice",
+      "title": "近1个月，您因“咳嗽或鼾声高”影响睡眠而烦恼的频率是？",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "无",
+          "value": 0
+        },
+        {
+          "label": "少于1次/周",
+          "value": 1
+        },
+        {
+          "label": "1–2次/周",
+          "value": 2
+        },
+        {
+          "label": "3次及以上/周",
+          "value": 3
+        }
+      ],
+      "scoring": {
+        "instrument": "PSQI",
+        "item": "5e",
+        "role": "scored",
+        "min": 0,
+        "max": 3,
+        "component": [
+          "E"
+        ]
+      },
+      "note": "",
+      "platform_order": 33
+    },
+    {
+      "id": "D10",
+      "variable": "psqi_10",
+      "section": "D",
+      "type": "single_choice",
+      "title": "近1个月，您因“感觉冷”影响睡眠而烦恼的频率是？",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "无",
+          "value": 0
+        },
+        {
+          "label": "少于1次/周",
+          "value": 1
+        },
+        {
+          "label": "1–2次/周",
+          "value": 2
+        },
+        {
+          "label": "3次及以上/周",
+          "value": 3
+        }
+      ],
+      "scoring": {
+        "instrument": "PSQI",
+        "item": "5f",
+        "role": "scored",
+        "min": 0,
+        "max": 3,
+        "component": [
+          "E"
+        ]
+      },
+      "note": "",
+      "platform_order": 34
+    },
+    {
+      "id": "D11",
+      "variable": "psqi_11",
+      "section": "D",
+      "type": "single_choice",
+      "title": "近1个月，您因“感觉热”影响睡眠而烦恼的频率是？",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "无",
+          "value": 0
+        },
+        {
+          "label": "少于1次/周",
+          "value": 1
+        },
+        {
+          "label": "1–2次/周",
+          "value": 2
+        },
+        {
+          "label": "3次及以上/周",
+          "value": 3
+        }
+      ],
+      "scoring": {
+        "instrument": "PSQI",
+        "item": "5g",
+        "role": "scored",
+        "min": 0,
+        "max": 3,
+        "component": [
+          "E"
+        ]
+      },
+      "note": "",
+      "platform_order": 35
+    },
+    {
+      "id": "D12",
+      "variable": "psqi_12",
+      "section": "D",
+      "type": "single_choice",
+      "title": "近1个月，您因“做恶梦”影响睡眠而烦恼的频率是？",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "无",
+          "value": 0
+        },
+        {
+          "label": "少于1次/周",
+          "value": 1
+        },
+        {
+          "label": "1–2次/周",
+          "value": 2
+        },
+        {
+          "label": "3次及以上/周",
+          "value": 3
+        }
+      ],
+      "scoring": {
+        "instrument": "PSQI",
+        "item": "5h",
+        "role": "scored",
+        "min": 0,
+        "max": 3,
+        "component": [
+          "E"
+        ]
+      },
+      "note": "",
+      "platform_order": 36
+    },
+    {
+      "id": "D13",
+      "variable": "psqi_13",
+      "section": "D",
+      "type": "single_choice",
+      "title": "近1个月，您因“疼痛不适”影响睡眠而烦恼的频率是？",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "无",
+          "value": 0
+        },
+        {
+          "label": "少于1次/周",
+          "value": 1
+        },
+        {
+          "label": "1–2次/周",
+          "value": 2
+        },
+        {
+          "label": "3次及以上/周",
+          "value": 3
+        }
+      ],
+      "scoring": {
+        "instrument": "PSQI",
+        "item": "5i",
+        "role": "scored",
+        "min": 0,
+        "max": 3,
+        "component": [
+          "E"
+        ]
+      },
+      "note": "",
+      "platform_order": 37
+    },
+    {
+      "id": "D14",
+      "variable": "psqi_14",
+      "section": "D",
+      "type": "single_choice",
+      "title": "近1个月，您因“其他影响睡眠的事情”影响睡眠而烦恼的频率是？",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "无",
+          "value": 0
+        },
+        {
+          "label": "少于1次/周",
+          "value": 1
+        },
+        {
+          "label": "1–2次/周",
+          "value": 2
+        },
+        {
+          "label": "3次及以上/周",
+          "value": 3
+        }
+      ],
+      "scoring": {
+        "instrument": "PSQI",
+        "item": "5j",
+        "role": "scored",
+        "min": 0,
+        "max": 3,
+        "component": [
+          "E"
+        ]
+      },
+      "note": "",
+      "platform_order": 38
+    },
+    {
+      "id": "D15",
+      "variable": "psqi_15",
+      "section": "D",
+      "type": "single_choice",
+      "title": "近1个月，总的来说，您认为自己的睡眠质量如何？",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "很好",
+          "value": 0
+        },
+        {
+          "label": "较好",
+          "value": 1
+        },
+        {
+          "label": "较差",
+          "value": 2
+        },
+        {
+          "label": "很差",
+          "value": 3
+        }
+      ],
+      "scoring": {
+        "instrument": "PSQI",
+        "item": "6",
+        "role": "scored",
+        "min": 0,
+        "max": 3,
+        "component": [
+          "A"
+        ]
+      },
+      "note": "",
+      "platform_order": 39
+    },
+    {
+      "id": "D16",
+      "variable": "psqi_16",
+      "section": "D",
+      "type": "single_choice",
+      "title": "近1个月，您使用药物催眠的情况是？",
+      "description": "指为帮助入睡而服用药物。",
+      "required": true,
+      "options": [
+        {
+          "label": "无",
+          "value": 0
+        },
+        {
+          "label": "少于1次/周",
+          "value": 1
+        },
+        {
+          "label": "1–2次/周",
+          "value": 2
+        },
+        {
+          "label": "3次及以上/周",
+          "value": 3
+        }
+      ],
+      "scoring": {
+        "instrument": "PSQI",
+        "item": "7",
+        "role": "scored",
+        "min": 0,
+        "max": 3,
+        "component": [
+          "F"
+        ]
+      },
+      "note": "",
+      "platform_order": 40
+    },
+    {
+      "id": "D17",
+      "variable": "psqi_17",
+      "section": "D",
+      "type": "single_choice",
+      "title": "近1个月，您常感到困倦吗？",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "无",
+          "value": 0
+        },
+        {
+          "label": "少于1次/周",
+          "value": 1
+        },
+        {
+          "label": "1–2次/周",
+          "value": 2
+        },
+        {
+          "label": "3次及以上/周",
+          "value": 3
+        }
+      ],
+      "scoring": {
+        "instrument": "PSQI",
+        "item": "8",
+        "role": "scored",
+        "min": 0,
+        "max": 3,
+        "component": [
+          "G"
+        ]
+      },
+      "note": "",
+      "platform_order": 41
+    },
+    {
+      "id": "D18",
+      "variable": "psqi_18",
+      "section": "D",
+      "type": "single_choice",
+      "title": "近1个月，您做事情的精力不足吗？",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "没有",
+          "value": 0
+        },
+        {
+          "label": "偶尔有",
+          "value": 1
+        },
+        {
+          "label": "有时有",
+          "value": 2
+        },
+        {
+          "label": "经常有",
+          "value": 3
+        }
+      ],
+      "scoring": {
+        "instrument": "PSQI",
+        "item": "9",
+        "role": "scored",
+        "min": 0,
+        "max": 3,
+        "component": [
+          "G"
+        ]
+      },
+      "note": "",
+      "platform_order": 42
+    },
+    {
+      "id": "D19",
+      "variable": "psqi_19",
+      "section": "D",
+      "type": "single_line",
+      "title": "若您在“其他影响睡眠的事情”一题中选择了任何非“无”选项，请说明具体内容。",
+      "description": "若“其他影响睡眠的事情”一题选择“无”，请直接跳过本题。",
+      "required": false,
+      "options": [],
+      "scoring": {
+        "instrument": "PSQI",
+        "item": "5j_text",
+        "role": "unscored"
+      },
+      "note": "",
+      "platform_order": 43
+    },
+    {
+      "id": "E1",
+      "variable": "attention_check",
+      "section": "E",
+      "type": "single_choice",
+      "title": "请在本题选择“同意”。",
+      "description": "",
+      "required": true,
+      "options": [
+        {
+          "label": "非常不同意",
+          "value": 1
+        },
+        {
+          "label": "不同意",
+          "value": 2
+        },
+        {
+          "label": "一般",
+          "value": 3
+        },
+        {
+          "label": "同意",
+          "value": 4
+        },
+        {
+          "label": "非常同意",
+          "value": 5
+        }
+      ],
+      "scoring": {
+        "instrument": "attention_check",
+        "role": "quality_control",
+        "correct_value": 4,
+        "correct_label": "同意"
+      },
+      "note": "",
+      "platform_order": 44
+    }
+  ],
+  "instrument_sources": {
+    "MPAI": {
+      "full_name": "Mobile Phone Addiction Index",
+      "items": 17,
+      "response_scale": "1=几乎没有, 2=偶尔, 3=有时, 4=经常, 5=总是",
+      "dimensions": {
+        "失控性": "C1–C7",
+        "戒断性": "C8–C11",
+        "逃避性": "C12–C14",
+        "低效性": "C15–C17"
+      },
+      "reference": "Leung, L. (2008); 中文版：黄海, 牛露颖, 周春燕, 等 (2014). 中国临床心理学杂志, 22(5), 835-838."
+    },
+    "PSQI": {
+      "full_name": "Pittsburgh Sleep Quality Index",
+      "self_rated_items": 19,
+      "scored_items": "D1–D18 (18条)",
+      "unscored_item": "D19 (5j的文字说明)",
+      "components": "A 主观睡眠质量; B 入睡时间; C 睡眠时间; D 睡眠效率; E 睡眠障碍; F 催眠药物; G 日间功能障碍",
+      "reference": "Buysse et al. (1989); 中文版：刘贤臣, 唐茂芹, 胡蕾, 等 (1996). 中华精神科杂志, 29(2), 103-107."
+    }
+  }
+}

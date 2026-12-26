@@ -1,0 +1,92 @@
+{
+  "platform": "腾讯问卷 (wj.qq.com)",
+  "survey_id": 29205178,
+  "hash": "m9e1",
+  "title": "大学生睡前手机使用与睡眠质量调查",
+  "scene": 1,
+  "edit_url": "https://wj.qq.com/edit?sid=29205178",
+  "answer_url": "https://wj.qq.com/s2/29205178/m9e1",
+  "status": "published",
+  "published": true,
+  "verified_at": "2026-12-26",
+  "structure_check": {
+    "items_total": 53,
+    "description_blocks": 9,
+    "questions_total": 44,
+    "section_counts": {
+      "A_background": 5,
+      "B_pre_sleep_phone": 2,
+      "C_MPAI": 17,
+      "D_PSQI": 19,
+      "E_attention_check": 1
+    },
+    "required_questions": 43,
+    "optional_questions": 1
+  },
+  "logic_rule": {
+    "carrier": "rule (基础逻辑)",
+    "description": "当 D14（q-46-0304）选择“无”（o-101-0efe）时，隐藏 D19 说明题（q-51-b0d6）；选择其他选项时显示。",
+    "rule": "{\"version\":\"3.0\",\"model\":[{\"type\":\"ConditionStatement\",\"condition\":[{\"condition\":{\"subjects\":[\"q-46-0304::o-101-0efe\"],\"action\":\"selectOn\",\"operator\":\"&&\"},\"operator\":\"&&\"}],\"expects\":[{\"action\":\"HideAction\",\"objects\":[\"q-51-b0d6\"]}]}]}"
+  },
+  "question_id_map": {
+    "A1": "q-3-f4e5",
+    "A2": "q-4-498e",
+    "A3": "q-5-3a14",
+    "A4": "q-6-848c",
+    "A5": "q-7-5fb4",
+    "B1": "q-10-7b59",
+    "B2": "q-11-bddf",
+    "C1": "q-14-131f",
+    "C2": "q-15-ab9a",
+    "C3": "q-16-81ca",
+    "C4": "q-17-cd79",
+    "C5": "q-18-4ab0",
+    "C6": "q-19-80a9",
+    "C7": "q-20-3fb4",
+    "C8": "q-21-aca2",
+    "C9": "q-22-ef2e",
+    "C10": "q-23-a26f",
+    "C11": "q-24-67c2",
+    "C12": "q-25-a739",
+    "C13": "q-26-0558",
+    "C14": "q-27-c5de",
+    "C15": "q-28-1a4f",
+    "C16": "q-29-95c3",
+    "C17": "q-30-9b97",
+    "D1": "q-33-576f",
+    "D2": "q-34-8ad8",
+    "D3": "q-35-fde5",
+    "D4": "q-36-00b2",
+    "D5": "q-37-770a",
+    "D6": "q-38-970a",
+    "D7": "q-39-416b",
+    "D8": "q-40-e7e0",
+    "D9": "q-41-082a",
+    "D10": "q-42-0253",
+    "D11": "q-43-3830",
+    "D12": "q-44-2d4e",
+    "D13": "q-45-7983",
+    "D14": "q-46-0304",
+    "D15": "q-47-a462",
+    "D16": "q-48-e14c",
+    "D17": "q-49-b928",
+    "D18": "q-50-b881",
+    "D19": "q-51-b0d6",
+    "E1": "q-53-a076"
+  },
+  "pending_checks": [
+    "平台“匿名作答”开关（is_anonymous_answer）当前为 false，需在后台确认/开启后再发布",
+    "发布前请在预览页核对 D19 的隐藏逻辑与各页展示"
+  ],
+  "published_at": "2026-12-26T23:19:05+08:00",
+  "publish_status": {
+    "status": 2,
+    "done": true,
+    "success": true
+  },
+  "anonymous_setting": {
+    "requested": true,
+    "result": "setting_not_available",
+    "note": "匿名填答属高级版功能，当前套餐不支持；当前为免登录、不采集位置的设置"
+  }
+}

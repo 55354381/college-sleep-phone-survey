@@ -1,0 +1,29 @@
+# 本地私有数据：严禁提交
+data/raw/
+data/private/
+data/interim/
+data/processed/
+data/output/
+analysis/output/
+data/**/*.xlsx
+data/**/*.xls
+data/**/*.sav
+data/**/*.dta
+data/**/*.rds
+data/**/*.parquet
+data/**/*.csv
+!data/response_template.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
